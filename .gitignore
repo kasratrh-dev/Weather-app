@@ -1,0 +1,14 @@
+# Local references, planning notes and release archives
+/design/
+/DECISIONS.md
+/ARCHITECTURE.md
+/releases/
+.env*
+.DS_Store
+Thumbs.db
+/assets/fonts/*/README.txt
+/assets/fonts/*/*.ttf
+/assets/fonts/*/static/*.ttf
+!/assets/fonts/DM_Sans/DMSans-VariableFont_opsz,wght.ttf
+!/assets/fonts/DM_Sans/static/DMSans-SemiBoldItalic.ttf
+!/assets/fonts/Bricolage_Grotesque/static/BricolageGrotesque-Bold.ttf

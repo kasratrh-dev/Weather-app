@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="moon" cx=".35" cy=".2" r=".8">
+      <stop stop-color="#fffadf"/><stop offset=".68" stop-color="#ffd267"/><stop offset="1" stop-color="#e99725"/>
+    </radialGradient>
+    <radialGradient id="cloud" cx=".4" cy=".2" r=".85">
+      <stop stop-color="white"/><stop offset=".6" stop-color="#eeeef2"/><stop offset="1" stop-color="#a7abc2"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#moon)" d="M56 12A38 38 0 1 0 88 64Q40 67 56 12Z"/><path fill="#fff3ba" d="m75 21 3 8 8 3-8 3-3 8-3-8-8-3 8-3ZM61 39l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
+</svg>
